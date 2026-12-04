@@ -1,0 +1,76 @@
+{
+  "pack": "KP2",
+  "id": "ST03",
+  "title": "ST03 Liquidity Transition",
+  "version": "0.1.0",
+  "status": "DRAFT",
+  "approved_by": null,
+  "citations": [
+    {
+      "id": "c1",
+      "path": "01_design/4.0/canonical_objects/Canonical_Objects.md",
+      "section": "\u00a78 State register",
+      "quote": "| ST03 | Liquidity Transition | Temporary reallocation period following maturity, sale, windfall, financing or similar dated event. |",
+      "sha256": "86b7f8b489c0d338daa679d4d600195d2f5cdc0049c29571aa38dc3e444a8f3b",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c2",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 State measurement table (ST03 row)",
+      "quote": "days since verified maturity/sale/windfall/financing receipt; current unallocated attributable residual > 0",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c3",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 State measurement table (ST03 row, rivals)",
+      "quote": "settlement delay; earmarks; instructed disposition; access restrictions; enter only after effective event; exit on evidenced disposition or no residual; elapsed expiry without adequate coverage is UNKNOWN",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c4",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.3 P05 row",
+      "quote": "days in {14,30,90}, selected",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c5",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a71 States (ST03 row)",
+      "quote": "Earmarks and disposition instructions unobservable except the TD rollover flag (a default, not an instruction)",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c6",
+      "path": "01_design/4.1_review/EDF_Core_Design_Specification_4_1.md",
+      "section": "\u00a72 Signal inventory (SG01 note)",
+      "quote": "SG01 is a dated milestone. It is distinct from ST03 (the transition after maturity), and it does not by itself create work.",
+      "sha256": "7d7d720f321587f913c5f4bd5766ec7a5be50394aefbc6cbe9adb0c8f6d5eb23",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c7",
+      "path": "01_design/4.0/canonical_objects/Canonical_Objects.md",
+      "section": "\u00a78 State register",
+      "quote": "All are **D1 / V0 / ACTIVE_WORKING** unless later refined.",
+      "sha256": "86b7f8b489c0d338daa679d4d600195d2f5cdc0049c29571aa38dc3e444a8f3b",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    }
+  ],
+  "object_class": "State",
+  "sections": {
+    "1_definition": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Authoritative wording (c1): a temporary reallocation period following a maturity, sale, windfall, financing or similar dated event. Measured as days since a verified receipt together with a current unallocated attributable residual above zero (c2). It starts only after the event is effective and ends on an evidenced disposition or when no residual remains (c3).",
+    "2_maturity": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. D1 / V0 / ACTIVE_WORKING (c7). Same limits as ST01: a working definition, not an empirically validated detector.",
+    "3_parameters_and_grid": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. P05 observation horizon: days in {14,30,90}, selected (c4). A current unresolved purpose may continue by source authority beyond the detector window (Numerical Design \u00a78.3 P05 row; read with read_source_excerpt on c4).",
+    "4_evidence_requirements": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Verified maturity, sale, windfall or financing receipt with its effective date, plus a measure of the unallocated residual. Rivals and qualifiers: settlement delay, earmarks, instructed disposition, access restrictions (c3). Earmarks and disposition instructions are not observable except the TD rollover flag, which is a default and not an instruction (c5). Rollover and maturity sources include adm_td_contract.",
+    "5_prerequisites_and_policy": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. ST03 is distinct from SG01: SG01 is the dated approaching-maturity milestone, ST03 the transition after it (c6). Elapsed expiry without adequate coverage is UNKNOWN, not FALSE (c3).",
+    "6_failure_modes_and_lessons": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Post-maturity cash retention looks like accumulation on a balance series but is a transition after a dated event; a detector that ignores the maturity date will call it ST01. KP4 L1 and L2 apply.",
+    "7_open_questions": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. How 'unallocated attributable residual' is computed from fixture columns is not quoted here. The P05 default is not stated in the quoted sources."
+  }
+}

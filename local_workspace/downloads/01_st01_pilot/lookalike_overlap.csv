@@ -1,0 +1,13 @@
+arm_id,split,n_episodes,suppressed,pct_st03_td_maturity_overlap,pct_sg02_single_day_burst,pct_fund_or_sd_redemption_overlap,pct_internal_transfer_dominant
+st01_w8_k3_q0,FIT,896,False,5.58,14.51,10.27,6.81
+st01_w8_k3_q0,OOT,257,False,7.78,22.57,17.12,12.06
+st01_w8_k2_q0,FIT,1787,False,9.4,57.53,22.1,13.21
+st01_w8_k2_q0,OOT,580,False,8.97,67.59,33.79,18.79
+st01_w13_k3_q0,FIT,848,False,5.66,13.92,9.43,6.84
+st01_w13_k3_q0,OOT,256,False,7.03,21.48,16.41,10.94
+st01_w8_k3_q50,FIT,501,False,4.99,12.38,9.38,6.19
+st01_w8_k3_q50,OOT,129,False,8.53,23.26,13.95,12.4
+st01_w8_k3_ext,FIT,896,False,5.58,14.4,10.27,6.7
+st01_w8_k3_ext,OOT,257,False,7.78,22.57,17.12,12.06
+casa_rise_l20_r15,FIT,5239,False,14.75,85.04,20.04,23.76
+casa_rise_l20_r15,OOT,1980,False,11.87,86.41,29.49,30.05

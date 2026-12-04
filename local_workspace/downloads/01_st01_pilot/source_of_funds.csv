@@ -1,0 +1,7 @@
+arm_id,split,n_episodes,suppressed,pct_net_external_inflow,pct_td_maturity_inflow,pct_fund_or_sd_redemption,pct_internal_inflow
+st01_w8_k3_q0,FIT,896,False,68.39,14.22,1.59,15.81
+st01_w8_k2_q0,FIT,1787,False,21.37,38.22,1.1,39.32
+st01_w13_k3_q0,FIT,848,False,70.33,13.36,1.47,14.83
+st01_w8_k3_q50,FIT,501,False,68.93,13.94,1.6,15.54
+st01_w8_k3_ext,FIT,896,False,68.39,14.22,1.59,15.81
+casa_rise_l20_r15,FIT,5239,False,25.81,34.97,2.13,37.1

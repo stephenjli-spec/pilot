@@ -1,0 +1,9 @@
+table,column,value,n_rows,suppressed
+fund_flow,c_currency,CNY,1430405,False
+fund_flow,c_currency,USD,126566,False
+fund_flow,c_currency,HKD,12029,False
+td_contract,c_currency,CNY,550026,False
+td_contract,c_currency,USD,177497,False
+td_contract,status,active,727523,False
+td_contract,rollover,Y,468784,False
+td_contract,rollover,N,258739,False

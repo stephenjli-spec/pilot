@@ -1,0 +1,6 @@
+{
+  "chart": "source_of_funds",
+  "min_group_n": 896,
+  "contains_client_ids": false,
+  "description": "Aggregate source-of-funds shares for FIT episodes."
+}

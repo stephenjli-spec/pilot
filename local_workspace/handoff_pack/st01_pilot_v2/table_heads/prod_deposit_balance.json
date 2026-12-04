@@ -1,0 +1,40 @@
+{
+  "table": "prod_deposit_balance",
+  "columns": [
+    {
+      "column": "client_key",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "casa_balance",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "td_balance",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "dt",
+      "type": "DATE",
+      "null": "YES"
+    }
+  ],
+  "synthetic_example_rows": [
+    {
+      "client_key": "EXAMPLE_CLIENT_001",
+      "casa_balance": 125000.0,
+      "td_balance": 300000.0,
+      "dt": "2024-06-15"
+    },
+    {
+      "client_key": "EXAMPLE_CLIENT_002",
+      "casa_balance": 48200.5,
+      "td_balance": 0.0,
+      "dt": "2024-06-15"
+    }
+  ],
+  "note": "Placeholder example rows only; real client data stays inside bank_online."
+}

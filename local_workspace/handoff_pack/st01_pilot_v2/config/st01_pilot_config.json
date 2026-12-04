@@ -1,0 +1,118 @@
+{
+  "config_version": "st01-pilot-0.2",
+  "_notes": "Declared assumptions for the ST01 Liquidity Accumulation air-gapped pilot (Run 2).",
+  "fit_end_date": "2025-06-30",
+  "min_cell_size": 50,
+  "dev_sample_pct": 20,
+  "dev_sample_seed": 42,
+  "st03_lookback_bd": 20,
+  "sg02_burst_ratio": 0.5,
+  "pre_td_horizon_days": [15, 45],
+  "trajectory_pre_bd": 40,
+  "trajectory_post_bd": 20,
+  "spot_check_n_clients": 12,
+  "spot_check_seed": 20261203,
+  "arms": [
+    {
+      "arm_id": "st01_w8_k3_q0",
+      "kind": "st01",
+      "label": "ST01 P04 Baseline (W=8, k=3, q=0, abs)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.0,
+      "severity_mode": "abs",
+      "include_td": 0
+    },
+    {
+      "arm_id": "st01_w8_k3_q50",
+      "kind": "st01",
+      "label": "ST01 FIT-Median Flat Cutoff (W=8, k=3, q=0.5, abs)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.5,
+      "severity_mode": "abs",
+      "include_td": 0
+    },
+    {
+      "arm_id": "st01_w8_k3_rel_q50",
+      "kind": "st01",
+      "label": "ST01 FIT-Median Relative Cutoff (W=8, k=3, q=0.5, rel)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.5,
+      "severity_mode": "rel",
+      "include_td": 0
+    },
+    {
+      "arm_id": "st01_w8_k3_ext50",
+      "kind": "st01",
+      "label": "ST01 External >=50%, >=2 wks, Total-Dep Rise (W=8, k=3)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.0,
+      "severity_mode": "abs",
+      "include_td": 0,
+      "min_ext_share": 0.5,
+      "min_ext_weeks": 2,
+      "require_total_dep_rise": true
+    },
+    {
+      "arm_id": "st01_w8_k3_ext70",
+      "kind": "st01",
+      "label": "ST01 External >=70%, >=2 wks, Total-Dep Rise (W=8, k=3)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.0,
+      "severity_mode": "abs",
+      "include_td": 0,
+      "min_ext_share": 0.7,
+      "min_ext_weeks": 2,
+      "require_total_dep_rise": true
+    },
+    {
+      "arm_id": "st01_w8_k3_ext50_rel50",
+      "kind": "st01",
+      "label": "ST01 External >=50% + Relative q=0.5 (W=8, k=3)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.5,
+      "severity_mode": "rel",
+      "include_td": 0,
+      "min_ext_share": 0.5,
+      "min_ext_weeks": 2,
+      "require_total_dep_rise": true
+    },
+    {
+      "arm_id": "st01_w8_k4_ext50",
+      "kind": "st01",
+      "label": "ST01 External >=50%, 3-of-4 Weeks (W=8, k=4)",
+      "W": 8,
+      "k": 4,
+      "cutoff_q": 0.0,
+      "severity_mode": "abs",
+      "include_td": 0,
+      "min_ext_share": 0.5,
+      "min_ext_weeks": 2,
+      "require_total_dep_rise": true
+    },
+    {
+      "arm_id": "st01_w8_k3_totdep",
+      "kind": "st01",
+      "label": "ST01 Total Deposits CASA+TD + External >=50% (W=8, k=3)",
+      "W": 8,
+      "k": 3,
+      "cutoff_q": 0.0,
+      "severity_mode": "abs",
+      "include_td": 1,
+      "min_ext_share": 0.5,
+      "min_ext_weeks": 2
+    },
+    {
+      "arm_id": "casa_rise_l20_r15",
+      "kind": "casa_rise",
+      "label": "Simple Comparator: CASA Rise (L=20bd, r=15%)",
+      "L": 20,
+      "r": 0.15
+    }
+  ]
+}

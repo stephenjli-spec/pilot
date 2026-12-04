@@ -1,0 +1,75 @@
+{
+  "table": "prod_td_contract",
+  "columns": [
+    {
+      "column": "client_key",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "c_currency",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "principal_ccy",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "placement_date",
+      "type": "BIGINT",
+      "null": "YES"
+    },
+    {
+      "column": "maturity_date",
+      "type": "BIGINT",
+      "null": "YES"
+    },
+    {
+      "column": "original_tenor_days",
+      "type": "BIGINT",
+      "null": "YES"
+    },
+    {
+      "column": "status",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "rollover",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "dt",
+      "type": "DATE",
+      "null": "YES"
+    }
+  ],
+  "synthetic_example_rows": [
+    {
+      "client_key": "EXAMPLE_CLIENT_001",
+      "c_currency": "CNY",
+      "principal_ccy": 300000.0,
+      "placement_date": 20240115,
+      "maturity_date": 20240715,
+      "original_tenor_days": 182,
+      "status": "active",
+      "rollover": "N",
+      "dt": "2024-06-15"
+    },
+    {
+      "client_key": "EXAMPLE_CLIENT_002",
+      "c_currency": "USD",
+      "principal_ccy": 50000.0,
+      "placement_date": 20240301,
+      "maturity_date": 20240901,
+      "original_tenor_days": 184,
+      "status": "active",
+      "rollover": "Y",
+      "dt": "2024-06-15"
+    }
+  ],
+  "note": "Placeholder example rows only; real client data stays inside bank_online."
+}

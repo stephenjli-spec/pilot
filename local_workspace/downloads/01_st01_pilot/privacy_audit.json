@@ -1,0 +1,24 @@
+{
+  "status": "APPROVED",
+  "min_cell_size": 50,
+  "files_checked": [
+    "aligned_trajectory.csv",
+    "aligned_trajectory.meta.json",
+    "aligned_trajectory.png",
+    "arm_summary.csv",
+    "daily_incidence.csv",
+    "daily_incidence.meta.json",
+    "daily_incidence.png",
+    "lookalike_overlap.csv",
+    "pilot_run_manifest.json",
+    "severity_threshold_curve.csv",
+    "severity_threshold_curve.meta.json",
+    "severity_threshold_curve.png",
+    "source_of_funds.csv",
+    "source_of_funds.meta.json",
+    "source_of_funds.png"
+  ],
+  "run_id": "20261203T134554Z_01_st01_pilot",
+  "script": "01_st01_pilot.py",
+  "approved_at_utc": "2026-12-03T13:45:59.719874+00:00"
+}

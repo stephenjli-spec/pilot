@@ -1,0 +1,6 @@
+{
+  "chart": "aligned_trajectory",
+  "min_group_n": 796,
+  "contains_client_ids": false,
+  "description": "Median and IQR normalized CASA trajectory."
+}

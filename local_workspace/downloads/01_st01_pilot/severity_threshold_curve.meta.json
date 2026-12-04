@@ -1,0 +1,6 @@
+{
+  "chart": "severity_threshold_curve",
+  "min_group_n": 3000,
+  "contains_client_ids": false,
+  "description": "FIT-only threshold sensitivity curve."
+}

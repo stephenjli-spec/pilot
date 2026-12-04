@@ -1,0 +1,70 @@
+{
+  "config_version": "st01-pilot-0.1",
+  "use_dev_sample": false,
+  "min_cell_size": 50,
+  "tables": {
+    "deposit_balance": {
+      "view_name": "prod_deposit_balance",
+      "n_rows": 1569000,
+      "n_clients": 3000,
+      "earliest_dt": "2024-01-01",
+      "latest_dt": "2025-12-31",
+      "n_distinct_dates": 523,
+      "client_days_quantiles": {
+        "p5": 523.0,
+        "p25": 523.0,
+        "p50": 523.0,
+        "p75": 523.0,
+        "p95": 523.0
+      }
+    },
+    "fund_flow": {
+      "view_name": "prod_fund_flow",
+      "n_rows": 1569000,
+      "n_clients": 3000,
+      "earliest_dt": "2024-01-01",
+      "latest_dt": "2025-12-31",
+      "n_distinct_dates": 523,
+      "client_days_quantiles": {
+        "p5": 523.0,
+        "p25": 523.0,
+        "p50": 523.0,
+        "p75": 523.0,
+        "p95": 523.0
+      }
+    },
+    "td_contract": {
+      "view_name": "prod_td_contract",
+      "n_rows": 727523,
+      "n_clients": 1498,
+      "earliest_dt": "2024-01-01",
+      "latest_dt": "2025-12-31",
+      "n_distinct_dates": 523,
+      "client_days_quantiles": {
+        "p5": 288.0,
+        "p25": 491.2,
+        "p50": 523.0,
+        "p75": 523.0,
+        "p95": 523.0
+      }
+    }
+  },
+  "calendar": {
+    "total_dates": 523,
+    "weekend_dates": 0,
+    "is_business_day_calendar": true,
+    "consecutive_date_gap_p50_days": 1.0,
+    "consecutive_date_gap_p95_days": 3.0,
+    "frac_1d_gap": 0.8008,
+    "frac_3d_weekend_gap": 0.1992
+  },
+  "join_checks": {
+    "balance_to_flow_match_rate": 1.0,
+    "active_td_contracts_per_client_day": {
+      "n_rows": 727523,
+      "p50": 1.0,
+      "p90": 1.0,
+      "p95": 1.0
+    }
+  }
+}

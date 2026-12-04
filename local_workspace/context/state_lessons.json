@@ -1,0 +1,131 @@
+{
+  "pack": "KP4",
+  "id": "state_lessons",
+  "title": "Lessons and anti-patterns (State studies and general)",
+  "version": "0.1.0",
+  "status": "DRAFT",
+  "approved_by": null,
+  "citations": [
+    {
+      "id": "k1",
+      "path": "91_historical_knowledge/client_intelligence/KNOWLEDGE_AND_LESSONS.md",
+      "section": "Cross-version conclusions",
+      "quote": "Numerical fixture success and attractive narratives do not establish semantic validity or real-world value.",
+      "sha256": "f22817ca43165d12cb9c8089ebee6cef3eabae77048fafa2bfe0ed0620c2cf04",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "k2",
+      "path": "91_historical_knowledge/client_intelligence/KNOWLEDGE_AND_LESSONS.md",
+      "section": "Archetype and CLCM POC",
+      "quote": "structured behavioural Approach B outperforms the labelled AI-augmented Approach C",
+      "sha256": "f22817ca43165d12cb9c8089ebee6cef3eabae77048fafa2bfe0ed0620c2cf04",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "k3",
+      "path": "91_historical_knowledge/client_intelligence/KNOWLEDGE_AND_LESSONS.md",
+      "section": "Agentic Client Intelligence Studio",
+      "quote": "snapshot data presented as history",
+      "sha256": "f22817ca43165d12cb9c8089ebee6cef3eabae77048fafa2bfe0ed0620c2cf04",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "k4",
+      "path": "91_historical_knowledge/client_intelligence/KNOWLEDGE_AND_LESSONS.md",
+      "section": "Cross-version conclusions",
+      "quote": "Static benchmark performance and temporal lifecycle behavior are different acceptance questions.",
+      "sha256": "f22817ca43165d12cb9c8089ebee6cef3eabae77048fafa2bfe0ed0620c2cf04",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "k5",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a76 Notes for the research module",
+      "quote": "Five synthetic clients support mechanics and plausibility checks only, not parameter selection by performance.",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "k6",
+      "path": "91_historical_knowledge/client_intelligence/KNOWLEDGE_AND_LESSONS.md",
+      "section": "Cross-version conclusions",
+      "quote": "Evidence grain and available history determine which methods can actually be evaluated.",
+      "sha256": "f22817ca43165d12cb9c8089ebee6cef3eabae77048fafa2bfe0ed0620c2cf04",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "k7",
+      "path": "91_historical_knowledge/client_intelligence/KNOWLEDGE_AND_LESSONS.md",
+      "section": "Validity review banner",
+      "quote": "Synthetic outputs are not bank validation",
+      "sha256": "f22817ca43165d12cb9c8089ebee6cef3eabae77048fafa2bfe0ed0620c2cf04",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    }
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "text": "Fixture or synthetic success shows the mechanics work; it does not establish semantic validity or real-world value.",
+      "applies_to": [
+        "GENERAL"
+      ],
+      "citation_ids": [
+        "k1",
+        "k7"
+      ]
+    },
+    {
+      "number": 2,
+      "text": "A structured baseline is always required: in the earlier POC the AI-labelled approach did not beat the structured comparator.",
+      "applies_to": [
+        "GENERAL"
+      ],
+      "citation_ids": [
+        "k2"
+      ]
+    },
+    {
+      "number": 3,
+      "text": "Do not present snapshot data as history.",
+      "applies_to": [
+        "GENERAL",
+        "State"
+      ],
+      "citation_ids": [
+        "k3"
+      ]
+    },
+    {
+      "number": 4,
+      "text": "A static benchmark result is not evidence of lifecycle behaviour over time.",
+      "applies_to": [
+        "State"
+      ],
+      "citation_ids": [
+        "k4"
+      ]
+    },
+    {
+      "number": 5,
+      "text": "Five synthetic clients support plumbing and plausibility checks only; never choose parameters by performance on them.",
+      "applies_to": [
+        "GENERAL"
+      ],
+      "citation_ids": [
+        "k5"
+      ]
+    },
+    {
+      "number": 6,
+      "text": "The grain and history of the evidence decide which methods can be evaluated; check observability before designing candidates.",
+      "applies_to": [
+        "GENERAL",
+        "State"
+      ],
+      "citation_ids": [
+        "k6"
+      ]
+    }
+  ]
+}

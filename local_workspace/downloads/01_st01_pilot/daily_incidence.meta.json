@@ -1,0 +1,6 @@
+{
+  "chart": "daily_incidence",
+  "min_group_n": 3000,
+  "contains_client_ids": false,
+  "description": "Daily percentage of clients ON per arm across FIT and OOT."
+}

@@ -1,0 +1,117 @@
+{
+  "table": "prod_fund_flow",
+  "columns": [
+    {
+      "column": "client_key",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "c_currency",
+      "type": "VARCHAR",
+      "null": "YES"
+    },
+    {
+      "column": "inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "outflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "net_flow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "external_inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "external_outflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "internal_inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "internal_outflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "td_maturity_inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "fund_redumption_inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "structure_deposit_maturity_inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "banca_payout_inflow_amt",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "max_single_inflow",
+      "type": "DOUBLE",
+      "null": "YES"
+    },
+    {
+      "column": "dt",
+      "type": "DATE",
+      "null": "YES"
+    }
+  ],
+  "synthetic_example_rows": [
+    {
+      "client_key": "EXAMPLE_CLIENT_001",
+      "c_currency": "CNY",
+      "inflow_amt": 50000.0,
+      "outflow_amt": 0.0,
+      "net_flow_amt": 50000.0,
+      "external_inflow_amt": 50000.0,
+      "external_outflow_amt": 0.0,
+      "internal_inflow_amt": 0.0,
+      "internal_outflow_amt": 0.0,
+      "td_maturity_inflow_amt": 0.0,
+      "fund_redumption_inflow_amt": 0.0,
+      "structure_deposit_maturity_inflow_amt": 0.0,
+      "banca_payout_inflow_amt": 0.0,
+      "max_single_inflow": 50000.0,
+      "dt": "2024-06-15"
+    },
+    {
+      "client_key": "EXAMPLE_CLIENT_002",
+      "c_currency": "CNY",
+      "inflow_amt": 12000.0,
+      "outflow_amt": 2000.0,
+      "net_flow_amt": 10000.0,
+      "external_inflow_amt": 0.0,
+      "external_outflow_amt": 2000.0,
+      "internal_inflow_amt": 12000.0,
+      "internal_outflow_amt": 0.0,
+      "td_maturity_inflow_amt": 12000.0,
+      "fund_redumption_inflow_amt": 0.0,
+      "structure_deposit_maturity_inflow_amt": 0.0,
+      "banca_payout_inflow_amt": 0.0,
+      "max_single_inflow": 12000.0,
+      "dt": "2024-06-15"
+    }
+  ],
+  "note": "Placeholder example rows only; real client data stays inside bank_online."
+}

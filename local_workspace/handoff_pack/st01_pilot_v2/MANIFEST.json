@@ -1,0 +1,68 @@
+{
+  "pack_name": "st01_pilot_v2",
+  "config_version": "st01-pilot-0.2",
+  "generated_at_utc": "2026-12-03T22:49:06.603405+00:00",
+  "file_count": 12,
+  "files": [
+    {
+      "path": "HANDOFF_README.md",
+      "bytes": 6876,
+      "sha256": "eef6b222547935ecdc2b4685cc4c3dc0456c9e333d7c79fa27313b5210208a0b"
+    },
+    {
+      "path": "config/st01_pilot_config.json",
+      "bytes": 3002,
+      "sha256": "b3ec0dc15d0ba4cc6515734e1ef18a340102e2ac2619d1ebf80d5d64d598a3b3"
+    },
+    {
+      "path": "context/VALIDATION_PROTOCOL.md",
+      "bytes": 3929,
+      "sha256": "4ff9df19afa4fbcf163c9f43369c6f667f94e76b4399ead490e92e144283b6ba"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 76,
+      "sha256": "96db4f9a8f09fb0814941e4e0605a471a44c7e81e63147d30a2838cecff1153d"
+    },
+    {
+      "path": "scripts/00_profile.py",
+      "bytes": 11806,
+      "sha256": "e1d76881c840de9937f72b04957b87d461967a0ec0fa418b53f9429266948df0"
+    },
+    {
+      "path": "scripts/01_st01_pilot.py",
+      "bytes": 41254,
+      "sha256": "e5ccda4e069fbb47140fd9d61c30c962f41d702fb16093cb220cf0d526c44d3e"
+    },
+    {
+      "path": "scripts/db_connector.py",
+      "bytes": 2289,
+      "sha256": "1c394e9692385bacba24573b15791d03839c6e359569171ad18cd326453a7acd"
+    },
+    {
+      "path": "scripts/verify_exports.py",
+      "bytes": 5343,
+      "sha256": "c89105b3e19138b12d2887eebc9c529c2677cf369041e69730d13ba96c456fb4"
+    },
+    {
+      "path": "table_heads/SCHEMA_SUMMARY.md",
+      "bytes": 1487,
+      "sha256": "40d5ac30d39b9d12de9e83da8f4c3df4c4a51d4c730f391da00fe5ff57d6fb75"
+    },
+    {
+      "path": "table_heads/prod_deposit_balance.json",
+      "bytes": 797,
+      "sha256": "6d2a24a228c4fab3b8eb30a40b76baea05bc5fbb8a4ea926b0261370dd3b7148"
+    },
+    {
+      "path": "table_heads/prod_fund_flow.json",
+      "bytes": 2673,
+      "sha256": "93031501b534cd0ee334cf5b66f447f570eefe824f0776193d091bf3b3b1d7b9"
+    },
+    {
+      "path": "table_heads/prod_td_contract.json",
+      "bytes": 1543,
+      "sha256": "1bb3ab60384c94b6f581a23d9d995c00b7525fb069091a4bd24791852741d3ea"
+    }
+  ]
+}

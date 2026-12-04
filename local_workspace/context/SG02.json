@@ -1,0 +1,76 @@
+{
+  "pack": "KP2",
+  "id": "SG02",
+  "title": "SG02 Material External Inflow",
+  "version": "0.1.0",
+  "status": "DRAFT",
+  "approved_by": null,
+  "citations": [
+    {
+      "id": "c1",
+      "path": "01_design/4.0/canonical_objects/Canonical_Objects.md",
+      "section": "\u00a79 Signal register",
+      "quote": "| SG02 | Material External Inflow |",
+      "sha256": "86b7f8b489c0d338daa679d4d600195d2f5cdc0049c29571aa38dc3e444a8f3b",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c2",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 Signal table (SG02 row)",
+      "quote": "positive attributable external flow / positive prior eligible resource scale, with frozen materiality threshold",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c3",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 Signal table (SG02 row, rivals)",
+      "quote": "exclude internal on-bank transfers; outside-bank same-client money may be external; receipt is not consolidation intent",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c4",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.3 P08 row",
+      "quote": "{0} plus known-label FIT empirical deciles of the registered normalised severity; select on TUNE; source minimum precision still applies",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c5",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a72 Signals (SG02 row)",
+      "quote": "Purpose of inflow unobservable (receipt \u2260 consolidation intent)",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c6",
+      "path": "01_design/4.1_review/EDF_Core_Design_Specification_4_1.md",
+      "section": "\u00a72 Signal inventory",
+      "quote": "- SG02 material external inflow",
+      "sha256": "7d7d720f321587f913c5f4bd5766ec7a5be50394aefbc6cbe9adb0c8f6d5eb23",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c7",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a72 Signals (SG02 row)",
+      "quote": "P08 materiality",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    }
+  ],
+  "object_class": "Signal",
+  "sections": {
+    "1_definition": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. A Signal is a qualified, dated change or milestone (Core Spec \u00a71.1), not a State. SG02 is the ratio of a positive attributable external flow to the positive prior eligible resource scale, judged against a frozen materiality threshold (c2). It is an event measure; it does not by itself say the client is accumulating liquidity.",
+    "2_maturity": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Signals are not given their own maturity line in the sources quoted here. Maturity: not verified for SG02 on this card; read Canonical Objects before citing a maturity.",
+    "3_parameters_and_grid": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. P08 (non-deterministic signal materiality): the threshold is 0 or a FIT empirical decile of the registered normalised severity, selected on TUNE (c4). The Data Observability Map lists P08 materiality as the tunable parameter for SG02 (c7).",
+    "4_evidence_requirements": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. External inflow amount and the prior resource scale from balances. Internal on-bank transfers are excluded; outside-bank money belonging to the same client may count as external (c3). Purpose of the inflow is not observable (c5).",
+    "5_prerequisites_and_policy": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Receipt is not consolidation intent (c3, c5). An SG02 event does not create a Requirement or an Opportunity on its own. In a challenge study for ST01 it serves as a rival explanation: an inflow burst is not a sustained build-up.",
+    "6_failure_modes_and_lessons": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Confusing a one-off inflow with sustained accumulation; counting internal transfers as external. KP4 L1 and L2 apply.",
+    "7_open_questions": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Definition of 'prior eligible resource scale' (window and balance columns) is not quoted. The materiality threshold default is not stated."
+  }
+}

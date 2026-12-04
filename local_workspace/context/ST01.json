@@ -1,0 +1,124 @@
+{
+  "pack": "KP2",
+  "id": "ST01",
+  "title": "ST01 Liquidity Accumulation",
+  "version": "0.1.0",
+  "status": "DRAFT",
+  "approved_by": null,
+  "citations": [
+    {
+      "id": "c1",
+      "path": "01_design/4.0/canonical_objects/Canonical_Objects.md",
+      "section": "\u00a78 State register",
+      "quote": "| ST01 | Liquidity Accumulation | Sustained abnormal build-up of liquid assets relative to client/context baseline. |",
+      "sha256": "86b7f8b489c0d338daa679d4d600195d2f5cdc0049c29571aa38dc3e444a8f3b",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c2",
+      "path": "01_design/4.0/canonical_objects/Canonical_Objects.md",
+      "section": "\u00a78 State register",
+      "quote": "All are **D1 / V0 / ACTIVE_WORKING** unless later refined.",
+      "sha256": "86b7f8b489c0d338daa679d4d600195d2f5cdc0049c29571aa38dc3e444a8f3b",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c3",
+      "path": "01_design/4.0/canonical_objects/Canonical_Objects.md",
+      "section": "Preamble",
+      "quote": "candidate additions do not constitute empirical detector validation.",
+      "sha256": "86b7f8b489c0d338daa679d4d600195d2f5cdc0049c29571aa38dc3e444a8f3b",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c4",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 State measurement table (ST01 row)",
+      "quote": "weekly accessible-liquid-resource slope minus anchored normal-use baseline slope; positive actual slope and positive abnormal excess",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c5",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 State measurement table (ST01 row, rivals)",
+      "quote": "bank planned flows, normal salary cycles, source restatement; recent qualifying excess persists; retain entry baseline until exit",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c6",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 States paragraph",
+      "quote": "Weekly normal-use baseline is the immediately preceding complete W weeks at episode entry, adjusted only for evidenced planned flows; freeze that anchor through the episode.",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c7",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.2 States paragraph",
+      "quote": "P04 defines persistence, severity-cutoff selection and exit hysteresis; insufficient complete observations are UNKNOWN.",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c8",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.3 P04 row",
+      "quote": "W in {4,8,13,26} complete weeks; entry support in >=ceil(0.75*k) of k in {2,3,4} complete observations; exit in <=floor(0.25*k) for 2 complete evaluations; severity cutoff from {0} plus FIT empirical deciles of the registered direction-aligned raw severity",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c9",
+      "path": "01_design/4.0/inference_and_qualification/Numerical_Design.md",
+      "section": "\u00a78.3 P04 row (origin)",
+      "quote": "Proposed study grid; unfitted",
+      "sha256": "bea8b7a66cea0a9e4e806ed3ce6c40ebf4a48b732644bcd2fe5c4daddc7adc67",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c10",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a71 States (ST01 row)",
+      "quote": "`deposit_balance.casa_balance` (+`td_balance`), daily; `daily_fund_flow` inflows for normal-cycle baseline",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c11",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a71 States (ST01 row)",
+      "quote": "Planned-flow and earmark rivals not observable (no commitments or intents)",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c12",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a76 Notes for the research module",
+      "quote": "Tune only parameters listed above, within the design grids (P03\u2013P08); propose off-grid values only with an explicit flag.",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    },
+    {
+      "id": "c13",
+      "path": "01_design/4.0/research_and_validation/Data_Observability_Map.md",
+      "section": "\u00a76 Notes for the research module",
+      "quote": "Where coverage is PART, the detector must expose the unobservable rival as UNKNOWN, not assume it away",
+      "sha256": "801dd50cbac72400110f39afae5f96500ca9c5548aa0025cc728b929451fce94",
+      "sealed_at": "2026-11-07T02:58:14Z"
+    }
+  ],
+  "object_class": "State",
+  "sections": {
+    "1_definition": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Authoritative wording (c1, c4): ST01 is 'Sustained abnormal build-up of liquid assets relative to client/context baseline'. Operationally the measurement is the weekly accessible-liquid-resource slope minus the anchored normal-use baseline slope, with a positive actual slope and a positive abnormal excess. The baseline is the preceding complete W weeks at episode entry, adjusted only for evidenced planned flows, and is frozen through the episode (c6). Boundary: an episode is a State, a bounded condition over an interval (Core Spec \u00a71.1); it is not a Signal and not a Requirement. SG04 (Liquidity Build-up Change) is a separate dated change Signal.",
+    "2_maturity": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Maturity D1 / V0 / ACTIVE_WORKING (c2). It permits use as a working research definition and as the comparator in a challenge study. It does not permit a claim of empirical validation (c3). Anything an agent proposes is stamped AGENT_PROPOSED and capped at D0/V0 by the study rules.",
+    "3_parameters_and_grid": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Parameter P04 only (c8, c9). Grid: W in {4,8,13,26} weeks; entry needs support in at least ceil(0.75*k) of k in {2,3,4} complete observations; exit when support is at most floor(0.25*k) for 2 complete evaluations; severity cutoff is 0 or a FIT empirical decile of the direction-aligned raw severity. The grid is a proposed study grid and is unfitted (c9). Tuning happens on TUNE only; off-grid values need an explicit flag and reviewer sign-off (c12).",
+    "4_evidence_requirements": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. To measure: daily CASA balance (plus TD balance) and daily fund-flow inflows for the normal-cycle baseline (c10). To rule out rivals: bank planned flows, normal salary cycles and source restatement (c5). Planned-flow and earmark rivals are not observable in this data (c11), so output B (State qualification) is UNKNOWN on the fixture. Insufficient complete observations give UNKNOWN (c7). Whether a given snapshot meets these requirements (FULL/PART/NOT) is decided by the study's data assessment, not stored here.",
+    "5_prerequisites_and_policy": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. UNKNOWN never clears a gate and missing evidence is never imputed (Core Spec \u00a71.3). A rival that cannot be observed must be reported as UNKNOWN, not assumed away (c13). A source-owned normal or planned trajectory supersedes a purely historical comparator when applicable and is recorded (Numerical Design \u00a78.2 States paragraph; not quoted here, read it with read_source_excerpt on c6's file).",
+    "6_failure_modes_and_lessons": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. Look-alikes the detector may confuse with ST01 on a flow-based fixture: an external inflow burst (SG02), post-maturity cash retention (ST03), internal transfers between the client's own accounts. Lessons that apply: see KP4 lessons L1, L2, L5 and L6 in state_lessons. Which fixture scenario corresponds to which look-alike is NOT verified here; the restricted episode manifest was not opened for this card.",
+    "7_open_questions": "DRAFT by Claude 6 Nov 2026, not yet reviewed against sources by Stephen. (a) 'Weekly slope' is not defined to the level of an estimator: OLS over daily balances inside a week, difference of weekly closing balances, or something else. (b) 'Accessible liquid resource' is not mapped to specific fixture columns beyond casa_balance and td_balance (c10); whether TD balance counts as liquid before maturity is open. (c) The default W and k for the primary comparator are not stated in the sources quoted. (d) The 'positive abnormal excess' threshold is the severity cutoff from P04, but the registered severity scale is not quoted. These are the same items recorded as decision D2 in the WP0 report."
+  }
+}

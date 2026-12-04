@@ -1,0 +1,16 @@
+table,column,n_rows,suppressed,null_rate,zero_rate,neg_rate,p10,p25,p50,p75,p90,p95
+deposit_balance,casa_balance,1569000,False,0.0,0.140689,0.0,0.0,504.41,5041.92,35641.31,286696.71,1074113.84
+deposit_balance,td_balance,1569000,False,0.0,0.54775,0.0,0.0,0.0,0.0,15547.53,177137.45,905327.2
+fund_flow,inflow_amt,1569000,False,0.0,0.958952,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,outflow_amt,1569000,False,0.0,0.977851,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,net_flow_amt,1569000,False,0.0,0.945516,0.017818,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,external_inflow_amt,1569000,False,0.0,0.967024,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,external_outflow_amt,1569000,False,0.0,0.989624,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,internal_inflow_amt,1569000,False,0.0,0.991751,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,td_maturity_inflow_amt,1569000,False,0.0,0.996757,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,fund_redumption_inflow_amt,1569000,False,0.0,0.994979,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,structure_deposit_maturity_inflow_amt,1569000,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,banca_payout_inflow_amt,1569000,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+fund_flow,max_single_inflow,1569000,False,0.0,0.958952,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+td_contract,principal_ccy,727523,False,0.0,0.0,0.0,9362.93,25383.99,99608.49,684820.87,5201809.39,17163555.76
+td_contract,original_tenor_days,727523,False,0.0,0.0,0.0,90.0,180.0,180.0,730.0,730.0,730.0

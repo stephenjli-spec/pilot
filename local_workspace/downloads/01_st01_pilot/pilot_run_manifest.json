@@ -1,0 +1,43 @@
+{
+  "config_version": "st01-pilot-0.1",
+  "generated_at_utc": "2026-12-03T13:45:58.827039+00:00",
+  "use_dev_sample": false,
+  "fit_end_date": "2025-06-30",
+  "n_clients": 3000,
+  "n_fit_dates": 391,
+  "n_oot_dates": 132,
+  "fitted_cutoffs": {
+    "st01_w8_k3_q0": 0.0,
+    "st01_w8_k2_q0": 0.0,
+    "st01_w13_k3_q0": 0.0,
+    "st01_w8_k3_q50": 448.27,
+    "st01_w8_k3_ext": 0.0,
+    "casa_rise_l20_r15": 0.15
+  },
+  "unknown_reason_counts": {
+    "st01_w8_k3_q0": {
+      "WARMUP_INSUFFICIENT_HISTORY": 177000,
+      "MISSING_BALANCE": 0
+    },
+    "st01_w8_k2_q0": {
+      "WARMUP_INSUFFICIENT_HISTORY": 162000,
+      "MISSING_BALANCE": 0
+    },
+    "st01_w13_k3_q0": {
+      "WARMUP_INSUFFICIENT_HISTORY": 252000,
+      "MISSING_BALANCE": 0
+    },
+    "st01_w8_k3_q50": {
+      "WARMUP_INSUFFICIENT_HISTORY": 177000,
+      "MISSING_BALANCE": 0
+    },
+    "st01_w8_k3_ext": {
+      "WARMUP_INSUFFICIENT_HISTORY": 177000,
+      "MISSING_BALANCE": 0
+    },
+    "casa_rise_l20_r15": {
+      "WARMUP_INSUFFICIENT_HISTORY": 60000,
+      "NONPOS_OR_MISSING_BASE": 216296
+    }
+  }
+}
